@@ -1,0 +1,60 @@
+name: Profile Telemetry Engine
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-engine.yml"
+      - "scripts/update_telemetry.py"
+
+permissions:
+  contents: write
+
+jobs:
+  generate-snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Crimson & Light Contribution Snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: saifarhan54-prog
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff2e4c&color_dots=#161b22,#3b1219,#7a1c2a,#c2253c,#ff2e4c
+            dist/snake-light.svg?palette=github-light&color_snake=#e11d48
+
+      - name: Push Snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  update-f1-and-activity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run F1 Countdown & Activity Script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: saifarhan54-prog
+        run: python scripts/update_telemetry.py
+
+      - name: Commit Updated Telemetry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/f1-telemetry.svg
+          git diff --staged --quiet || git commit -m "chore: sync F1 telemetry & activity [skip ci]"
+          git push

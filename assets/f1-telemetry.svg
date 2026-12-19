@@ -1,0 +1,57 @@
+<svg width="900" height="145" viewBox="0 0 900 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="f1Bg" x1="0" y1="0" x2="900" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080A0F"/>
+      <stop offset="65%" stop-color="#110B10"/>
+      <stop offset="100%" stop-color="#1B0A11"/>
+    </linearGradient>
+    <linearGradient id="f1Red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF1E3C"/>
+      <stop offset="100%" stop-color="#FF6B4A"/>
+    </linearGradient>
+    <clipPath id="f1Clip"><rect width="900" height="145" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; letter-spacing: 1.5px; }
+    .race { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 800; font-size: 26px; fill: #F8FAFC; letter-spacing: 1.5px; }
+    .count { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; font-weight: 800; font-size: 30px; fill: #FF2E4C; }
+    .l1 { animation: lights 3.5s ease-in-out infinite; }
+    .l2 { animation: lights 3.5s ease-in-out 0.35s infinite; }
+    .l3 { animation: lights 3.5s ease-in-out 0.70s infinite; }
+    .l4 { animation: lights 3.5s ease-in-out 1.05s infinite; }
+    .l5 { animation: lights 3.5s ease-in-out 1.40s infinite; }
+    @keyframes lights {
+      0%, 15% { opacity: 0.2; }
+      35%, 75% { opacity: 1; }
+      85%, 100% { opacity: 0.15; }
+    }
+  </style>
+  <g clip-path="url(#f1Clip)">
+    <rect width="900" height="145" fill="url(#f1Bg)"/>
+    <rect x="0" y="0" width="6" height="145" fill="url(#f1Red)"/>
+
+    <g transform="translate(32, 22)">
+      <rect x="0" y="0" width="94" height="20" rx="10" fill="#171B26" stroke="#283044"/>
+      <circle class="l1" cx="15" cy="10" r="4" fill="#FF1E3C"/>
+      <circle class="l2" cx="31" cy="10" r="4" fill="#FF1E3C"/>
+      <circle class="l3" cx="47" cy="10" r="4" fill="#FF1E3C"/>
+      <circle class="l4" cx="63" cy="10" r="4" fill="#FF1E3C"/>
+      <circle class="l5" cx="79" cy="10" r="4" fill="#FF1E3C"/>
+      <text x="108" y="14" class="mono" font-size="11" fill="#CBD5E1">F1 PIT-WALL // 2027 PRE-SEASON TEST // ROUND 01 BAHRAIN GP IN 85 DAYS</text>
+    </g>
+
+    <text x="32" y="78" class="race">BAHRAIN PRE-SEASON TESTING</text>
+    <text x="32" y="100" class="mono" font-size="11" fill="#94A3B8">BAHRAIN INTERNATIONAL CIRCUIT // SAKHIR, BAHRAIN</text>
+
+    <rect x="32" y="116" width="420" height="6" rx="3" fill="#1E2433"/>
+    <rect x="32" y="116" width="16" height="6" rx="3" fill="url(#f1Red)"/>
+    <text x="464" y="122" class="mono" font-size="10" fill="#64748B">SEASON PROGRESS: 00/24</text>
+
+    <rect x="652" y="24" width="220" height="96" rx="12" fill="#121520" stroke="#2A1D27"/>
+    <text x="762" y="50" text-anchor="middle" class="mono" font-size="10" fill="#94A3B8">NEXT SESSION // 24 FEB 2027</text>
+    <text x="762" y="88" text-anchor="middle" class="count">T-67 DAYS</text>
+    <text x="762" y="108" text-anchor="middle" class="mono" font-size="9" fill="#64748B">AUTO-SYNCED 2026-12-19</text>
+
+    <rect x="0.5" y="0.5" width="899" height="144" rx="13.5" stroke="#242938"/>
+  </g>
+</svg>
