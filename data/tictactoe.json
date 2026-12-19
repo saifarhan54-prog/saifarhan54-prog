@@ -1,0 +1,22 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "status": "playing",
+  "winner": null,
+  "last_move": "Waiting for first challenger \u2014 click any square to play as \u274c!",
+  "stats": {
+    "visitors_won": 0,
+    "bot_won": 0,
+    "draws": 0
+  },
+  "recent_players": []
+}

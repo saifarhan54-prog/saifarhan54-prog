@@ -1,0 +1,4 @@
+auto-setup.ps1
+RUN_ME.bat
+data/last_comment.txt
+__pycache__/

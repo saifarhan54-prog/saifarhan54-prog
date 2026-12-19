@@ -1,0 +1,74 @@
+<svg width="440" height="205" viewBox="0 0 440 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="irBg" x1="0" y1="0" x2="440" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="100%" stop-color="#17100A"/>
+    </linearGradient>
+    <linearGradient id="irAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF6B4A"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+    <clipPath id="irClip"><rect width="440" height="205" rx="14"/></clipPath>
+    <clipPath id="irBoxClip"><rect width="142" height="72" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 800; font-size: 22px; fill: #F8FAFC; }
+    .desc { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 12.5px; fill: #94A3B8; }
+    .tag { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.8px; }
+    .ping1 { animation: sonar 2.4s ease-out infinite; }
+    .ping2 { animation: sonar 2.4s ease-out 0.8s infinite; }
+    .ping3 { animation: sonar 2.4s ease-out 1.6s infinite; }
+    .dot { animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes sonar {
+      0% { opacity: 0.9; transform: scale(0.35); }
+      100% { opacity: 0; transform: scale(1.1); }
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+  <g clip-path="url(#irClip)">
+    <rect width="440" height="205" fill="url(#irBg)"/>
+    <rect x="0" y="0" width="440" height="3" fill="url(#irAccent)"/>
+
+    <g transform="translate(275, 16)">
+      <g clip-path="url(#irBoxClip)">
+        <rect width="142" height="72" fill="#14110E"/>
+        <g transform="translate(71, 60)">
+          <path d="M 0 0 L -46 -40 A 60 60 0 0 1 46 -40 Z" fill="#FF6B4A" fill-opacity="0.1"/>
+          <g class="ping1" transform-origin="0 0">
+            <path d="M -36 -30 A 46 46 0 0 1 36 -30" stroke="#FF6B4A" stroke-width="1.8" fill="none"/>
+          </g>
+          <g class="ping2" transform-origin="0 0">
+            <path d="M -36 -30 A 46 46 0 0 1 36 -30" stroke="#FACC15" stroke-width="1.6" fill="none"/>
+          </g>
+          <g class="ping3" transform-origin="0 0">
+            <path d="M -36 -30 A 46 46 0 0 1 36 -30" stroke="#FF6B4A" stroke-width="1.4" fill="none"/>
+          </g>
+          <circle cx="0" cy="0" r="4.5" fill="#FACC15"/>
+        </g>
+        <text x="10" y="16" class="tag" fill="#FDBA74" font-size="8">180° ToF FOV</text>
+      </g>
+      <rect width="142" height="72" rx="10" stroke="#33261B" fill="none"/>
+    </g>
+
+    <rect x="22" y="20" width="132" height="22" rx="11" fill="#2A1910" stroke="#FF6B4A" stroke-opacity="0.5"/>
+    <circle class="dot" cx="34" cy="31" r="3.5" fill="#FF6B4A"/>
+    <text x="44" y="34.5" class="tag" fill="#FDBA74">HARDWARE / IOT</text>
+
+    <text x="22" y="76" class="title">Infra Reach (IR)</text>
+    <text x="22" y="108" class="desc">Wearable assistive navigation belt for visually</text>
+    <text x="22" y="126" class="desc">impaired users with 4x VL53L1X LiDAR sensors,</text>
+    <text x="22" y="144" class="desc">directional haptics &amp; bone-conduction audio.</text>
+
+    <g transform="translate(22, 166)">
+      <rect x="0" y="0" width="76" height="22" rx="6" fill="#1D1714" stroke="#3B2B22"/>
+      <text x="10" y="14.5" class="tag" fill="#CBD5E1">ESP32-C3</text>
+      <rect x="84" y="0" width="72" height="22" rx="6" fill="#1D1714" stroke="#3B2B22"/>
+      <text x="94" y="14.5" class="tag" fill="#CBD5E1">VL53L1X</text>
+      <rect x="164" y="0" width="78" height="22" rx="6" fill="#1D1714" stroke="#3B2B22"/>
+      <text x="174" y="14.5" class="tag" fill="#CBD5E1">DRV2605L</text>
+      <text x="322" y="14.5" class="tag" fill="#FACC15">PROTOTYPE ●</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="439" height="204" rx="13.5" stroke="#2F241D"/>
+  </g>
+</svg>

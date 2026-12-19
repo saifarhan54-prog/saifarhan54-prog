@@ -1,0 +1,70 @@
+<svg width="440" height="205" viewBox="0 0 440 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fvBg" x1="0" y1="0" x2="440" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="100%" stop-color="#170B12"/>
+    </linearGradient>
+    <linearGradient id="fvAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2E4C"/>
+      <stop offset="100%" stop-color="#FF8A4C"/>
+    </linearGradient>
+    <clipPath id="fvClip"><rect width="440" height="205" rx="14"/></clipPath>
+    <clipPath id="fvBoxClip"><rect width="142" height="72" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 800; font-size: 22px; fill: #F8FAFC; }
+    .desc { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 12.5px; fill: #94A3B8; }
+    .tag { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.8px; }
+    .wave1 { animation: pluck1 3.2s ease-in-out infinite; }
+    .wave2 { animation: pluck2 2.6s ease-in-out infinite; }
+    .orb { animation: orbit 4.5s ease-in-out infinite; }
+    .glow { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pluck1 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes pluck2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(7px); } }
+    @keyframes orbit {
+      0%, 100% { transform: translate(0px, 0px); }
+      33% { transform: translate(18px, -12px); }
+      66% { transform: translate(-12px, 10px); }
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <g clip-path="url(#fvClip)">
+    <rect width="440" height="205" fill="url(#fvBg)"/>
+    <rect x="0" y="0" width="440" height="3" fill="url(#fvAccent)"/>
+
+    <g transform="translate(275, 16)">
+      <g clip-path="url(#fvBoxClip)">
+        <rect width="142" height="72" fill="#10131C"/>
+        <path class="wave1" d="M 10 24 Q 71 8 132 24" stroke="#FF2E4C" stroke-width="1.8" fill="none" stroke-opacity="0.85"/>
+        <path class="wave2" d="M 10 38 Q 71 54 132 38" stroke="#FF8A4C" stroke-width="1.5" fill="none" stroke-opacity="0.7"/>
+        <path class="wave1" d="M 10 52 Q 71 42 132 52" stroke="#00E5FF" stroke-width="1.2" fill="none" stroke-opacity="0.55"/>
+        <g class="orb">
+          <circle cx="71" cy="36" r="10" fill="#FF2E4C" fill-opacity="0.18"/>
+          <circle cx="71" cy="36" r="4" fill="#F8FAFC"/>
+        </g>
+      </g>
+      <rect width="142" height="72" rx="10" stroke="#242938" fill="none"/>
+    </g>
+
+    <rect x="22" y="20" width="96" height="22" rx="11" fill="#26121A" stroke="#FF2E4C" stroke-opacity="0.5"/>
+    <circle class="glow" cx="34" cy="31" r="3.5" fill="#FF2E4C"/>
+    <text x="44" y="34.5" class="tag" fill="#FF6B81">STUDIO</text>
+
+    <text x="22" y="76" class="title">Faravoid</text>
+    <text x="22" y="108" class="desc">Creative tech-integration startup building kinetic</text>
+    <text x="22" y="126" class="desc">web experiences, workflow automation &amp; digital</text>
+    <text x="22" y="144" class="desc">systems for modern businesses.</text>
+
+    <g transform="translate(22, 166)">
+      <rect x="0" y="0" width="84" height="22" rx="6" fill="#151926" stroke="#262E42"/>
+      <text x="10" y="14.5" class="tag" fill="#CBD5E1">FULL-STACK</text>
+      <rect x="92" y="0" width="76" height="22" rx="6" fill="#151926" stroke="#262E42"/>
+      <text x="104" y="14.5" class="tag" fill="#CBD5E1">MOTION UI</text>
+      <rect x="176" y="0" width="92" height="22" rx="6" fill="#151926" stroke="#262E42"/>
+      <text x="187" y="14.5" class="tag" fill="#CBD5E1">AUTOMATION</text>
+      <text x="316" y="14.5" class="tag" fill="#FF2E4C">FARAVOID.IN →</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="439" height="204" rx="13.5" stroke="#22283A"/>
+  </g>
+</svg>

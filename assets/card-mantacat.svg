@@ -1,0 +1,73 @@
+<svg width="440" height="205" viewBox="0 0 440 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mcBg" x1="0" y1="0" x2="440" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="100%" stop-color="#081A17"/>
+    </linearGradient>
+    <linearGradient id="mcAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <clipPath id="mcClip"><rect width="440" height="205" rx="14"/></clipPath>
+    <clipPath id="mcBoxClip"><rect width="142" height="72" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 800; font-size: 22px; fill: #F8FAFC; }
+    .desc { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-size: 12.5px; fill: #94A3B8; }
+    .tag { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.8px; }
+    .boat { animation: bob 2.8s ease-in-out infinite; }
+    .ripple { animation: flow 2.4s linear infinite; }
+    .paddle { animation: spin 1.6s linear infinite; }
+    .dot { animation: pulse 1.8s ease-in-out infinite; }
+    @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes flow { 0% { transform: translateX(0px); } 100% { transform: translateX(-28px); } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+  <g clip-path="url(#mcClip)">
+    <rect width="440" height="205" fill="url(#mcBg)"/>
+    <rect x="0" y="0" width="440" height="3" fill="url(#mcAccent)"/>
+
+    <g transform="translate(275, 16)">
+      <g clip-path="url(#mcBoxClip)">
+        <rect width="142" height="72" fill="#0B1615"/>
+        <g class="ripple" opacity="0.55">
+          <path d="M 0 52 Q 14 46 28 52 T 56 52 T 84 52 T 112 52 T 140 52 T 168 52 T 196 52" stroke="#10B981" stroke-width="1.4" fill="none"/>
+          <path d="M -8 60 Q 6 55 20 60 T 48 60 T 76 60 T 104 60 T 132 60 T 160 60 T 188 60" stroke="#00E5FF" stroke-width="1.1" fill="none"/>
+        </g>
+        <g class="boat" transform="translate(34, 20)">
+          <rect x="10" y="14" width="52" height="10" rx="5" fill="#10B981" fill-opacity="0.25" stroke="#10B981" stroke-width="1.5"/>
+          <rect x="20" y="6" width="32" height="8" rx="3" fill="#0D2924" stroke="#00E5FF" stroke-width="1.2"/>
+          <g transform="translate(66, 19)">
+            <g class="paddle">
+              <circle cx="0" cy="0" r="6" stroke="#34D399" stroke-width="1.3" fill="none"/>
+              <line x1="-6" y1="0" x2="6" y2="0" stroke="#34D399" stroke-width="1.3"/>
+              <line x1="0" y1="-6" x2="0" y2="6" stroke="#34D399" stroke-width="1.3"/>
+            </g>
+          </g>
+        </g>
+        <text x="10" y="16" class="tag" fill="#6EE7B7" font-size="8">AUTONOMOUS</text>
+      </g>
+      <rect width="142" height="72" rx="10" stroke="#183832" fill="none"/>
+    </g>
+
+    <rect x="22" y="20" width="104" height="22" rx="11" fill="#0B2921" stroke="#10B981" stroke-opacity="0.5"/>
+    <circle class="dot" cx="34" cy="31" r="3.5" fill="#10B981"/>
+    <text x="44" y="34.5" class="tag" fill="#6EE7B7">ROBOTICS</text>
+
+    <text x="22" y="76" class="title">Manta-Cat</text>
+    <text x="22" y="108" class="desc">Autonomous river-cleaning catamaran with dual</text>
+    <text x="22" y="126" class="desc">Johnson 300 RPM drives, floating bobber weir,</text>
+    <text x="22" y="144" class="desc">paddle collector &amp; autonomous waste discard.</text>
+
+    <g transform="translate(22, 166)">
+      <rect x="0" y="0" width="90" height="22" rx="6" fill="#0E201D" stroke="#1A3D36"/>
+      <text x="10" y="14.5" class="tag" fill="#CBD5E1">DUAL 300RPM</text>
+      <rect x="98" y="0" width="92" height="22" rx="6" fill="#0E201D" stroke="#1A3D36"/>
+      <text x="108" y="14.5" class="tag" fill="#CBD5E1">EMBEDDED C++</text>
+      <text x="322" y="14.5" class="tag" fill="#10B981">PROTOTYPE ●</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="439" height="204" rx="13.5" stroke="#17342E"/>
+  </g>
+</svg>
