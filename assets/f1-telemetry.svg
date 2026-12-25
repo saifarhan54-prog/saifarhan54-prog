@@ -37,7 +37,7 @@
       <circle class="l3" cx="47" cy="10" r="4" fill="#FF1E3C"/>
       <circle class="l4" cx="63" cy="10" r="4" fill="#FF1E3C"/>
       <circle class="l5" cx="79" cy="10" r="4" fill="#FF1E3C"/>
-      <text x="108" y="14" class="mono" font-size="11" fill="#CBD5E1">F1 PIT-WALL // 2027 PRE-SEASON TEST // ROUND 01 BAHRAIN GP IN 80 DAYS</text>
+      <text x="108" y="14" class="mono" font-size="11" fill="#CBD5E1">F1 PIT-WALL // 2027 PRE-SEASON TEST // ROUND 01 BAHRAIN GP IN 79 DAYS</text>
     </g>
 
     <text x="32" y="78" class="race">BAHRAIN PRE-SEASON TESTING</text>
@@ -49,8 +49,8 @@
 
     <rect x="652" y="24" width="220" height="96" rx="12" fill="#121520" stroke="#2A1D27"/>
     <text x="762" y="50" text-anchor="middle" class="mono" font-size="10" fill="#94A3B8">NEXT SESSION // 24 FEB 2027</text>
-    <text x="762" y="88" text-anchor="middle" class="count">T-62 DAYS</text>
-    <text x="762" y="108" text-anchor="middle" class="mono" font-size="9" fill="#64748B">AUTO-SYNCED 2026-12-24</text>
+    <text x="762" y="88" text-anchor="middle" class="count">T-61 DAYS</text>
+    <text x="762" y="108" text-anchor="middle" class="mono" font-size="9" fill="#64748B">AUTO-SYNCED 2026-12-25</text>
 
     <rect x="0.5" y="0.5" width="899" height="144" rx="13.5" stroke="#242938"/>
   </g>
